@@ -1,0 +1,9 @@
+Coloca el archivo PDF del reglamento en esta carpeta con el nombre:
+
+    reglamento.pdf
+
+Luego en el panel de administración (sección Reglamento) ingresa la URL:
+
+    /reglamento.pdf
+
+Vite sirve esta carpeta public/ como archivos estáticos en la raíz del sitio.
